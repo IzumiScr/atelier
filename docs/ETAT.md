@@ -1,6 +1,6 @@
 # État du projet Atelier
 
-Mis à jour et vérifié le 26/11/2026. Règles d'entretien : `CLAUDE.md`, partie « Mémoire du projet ».
+Mis à jour et vérifié le 29/11/2026. Règles d'entretien : `CLAUDE.md`, partie « Mémoire du projet ».
 
 ## Où on en est
 
@@ -9,9 +9,11 @@ Mis à jour et vérifié le 26/11/2026. Règles d'entretien : `CLAUDE.md`, parti
 - **Le portail actuel** (page noire, code d'accès vérifié dans le navigateur, cartes de projets dans
   `projets.js`) est en ligne sur GitHub Pages, publié depuis `main`.
 - **Rien n'est encore sur le domaine** : il n'est pas acheté, aucune appli n'y est publiée.
+- **Script de démarrage** (environnement cloud du propriétaire) : version revue le 29/11/2026, sans le réglage Git trop large ; lancée ici sans erreur. Remplacement sur l'autre environnement signalé par la session dédiée, à confirmer par le propriétaire.
 
 ## Décisions en vigueur
 
+- **Sessions** (29/11/2026) : la suite du portail se fait dans une session dédiée au seul dépôt Atelier, pas dans une session qui mêle plusieurs dépôts.
 - **Domaine** : `aportatelier.fr` (un seul P), `aportatelier.com` en secours. Tant qu'il n'est pas
   acheté : adresse provisoire, modifiable en un seul endroit.
 - **Adresses** : le portail à la racine, chaque appli sur `<id>.aportatelier.fr`.
@@ -54,6 +56,7 @@ Mis à jour et vérifié le 26/11/2026. Règles d'entretien : `CLAUDE.md`, parti
 Dans une nouvelle session (dépôt Atelier seul ; `/model haiku`, `/effort xhigh`, `/advisor sonnet`) :
 créer `.claude/settings.json` et le fusionner dans `main` (accord donné le 26/11/2026), puis le grand
 ménage, puis la 0.5 et la 0.6. Détail : `docs/memoire/sessions/2026-11-26-echelle-et-conseiller.md`.
+Note du 29/11/2026 (script de démarrage, session dédiée) : `docs/memoire/sessions/2026-11-29-script-et-session.md`.
 
 ## Questions ouvertes
 
@@ -66,6 +69,7 @@ ménage, puis la 0.5 et la 0.6. Détail : `docs/memoire/sessions/2026-11-26-eche
 - Acheter le domaine, le moment venu.
 - Recréer la tâche planifiée avec ce dépôt attaché. Accepté, à faire plus tard : Claude lira d'abord la
   documentation officielle pour donner les étapes exactes.
+- Vérifier que le script de démarrage de l'autre environnement a bien été remplacé (signalé le 29/11/2026).
 
 ## À traiter plus tard
 
@@ -88,3 +92,4 @@ ménage, puis la 0.5 et la 0.6. Détail : `docs/memoire/sessions/2026-11-26-eche
   au grand ménage suivant.
 - `docs/memoire/test-modeles.md` (temporaire) : test d'un mois de la tâche planifiée, Sonnet contre
   Opus, calendrier et résultats. Mots-clés : test, modèle, Sonnet, Opus, comparaison, tâche planifiée.
+
