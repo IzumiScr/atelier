@@ -14,7 +14,7 @@ window.ATELIER_PROJETS = [
     note: "En ligne sur Cloudflare"
   },
   {
-    nom: "Atlas OSINT",
+    nom: "OSINT",
     description: "Atelier de recherche en sources ouvertes, traçable et vérifiable, avec une toile 3D.",
     site: "",
     depot: "https://github.com/IzumiScr/atlas-osint",
