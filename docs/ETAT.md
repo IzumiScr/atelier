@@ -1,6 +1,7 @@
 # État du projet Atelier
 
-Mis à jour et vérifié le 27/11/2026. Règles d'entretien : `CLAUDE.md`, partie « Mémoire du projet ».
+Mis à jour le 30/11/2026, vérifié en entier le 27/11/2026.
+Règles d'entretien : `CLAUDE.md`, partie « Mémoire du projet ».
 
 ## Où on en est
 
@@ -46,7 +47,8 @@ Mis à jour et vérifié le 27/11/2026. Règles d'entretien : `CLAUDE.md`, parti
 - **Frontière public / privé (0.2)** : règles dans `CLAUDE.md` ; un dépôt privé séparé tient la
   correspondance « appli A = … ».
 - **Mémoire** : fichiers dans le dépôt et outils de Claude Code (règles dans `CLAUDE.md`), avec une
-  recherche hybride et une veille des outils d'Anthropic (voir la carte ci-dessous).
+  recherche hybride et une veille des outils d'Anthropic (voir la carte ci-dessous). Routine de fin de
+  session (mise à jour, note, envoi dans `main`) faite par Claude seul : accord reconfirmé le 30/11/2026.
 - **Entretien automatique** : tâche planifiée « Atelier : entretien de la mémoire » (dimanche 20 h 13,
   heure de Paris, jusqu'au 26/11/2027 : ménage si le dépôt a changé, puis veille rapide ; premier mois en
   test Sonnet contre Opus, voir la carte). **En pause depuis le 26/11/2026** : ses sessions n'ont pas
@@ -59,8 +61,9 @@ Mis à jour et vérifié le 27/11/2026. Règles d'entretien : `CLAUDE.md`, parti
   « Inviter quelqu'un » : adresse + applis choisies, l'e-mail d'invitation part tout seul (le verrou
   Cloudflare Access accepte une adresse mais n'envoie pas d'invitation lui-même).
 - **Agents permanents** : aucun pour l'instant ; ils viendront plus tard, au moment du codage.
-- **Modèles (26/11/2026)** : échelle Haiku → Sonnet → Opus (règle dans `CLAUDE.md`) ; conseiller Sonnet
-  testé, il marche ; fichier de réglages du dépôt à créer (voir « Prochaine action »).
+- **Modèles** : choix automatique du modèle et de l'effort désactivé le 27/11/2026 (règle dans
+  `CLAUDE.md`) ; le propriétaire choisit lui-même. La « Prochaine action » ci-dessous date d'avant :
+  ses réglages de modèle sont à revoir avec lui.
 
 ## Prochaine action
 
@@ -80,6 +83,8 @@ ménage, puis la 0.5 et la 0.6. Détail : `docs/memoire/sessions/2026-11-26-eche
 ## À faire par le propriétaire
 
 - Acheter le domaine, le moment venu.
+- Confirmer que le script de démarrage de son autre environnement cloud a bien été remplacé
+  (signalé le 29/11/2026 ; détail : `docs/memoire/sessions/2026-11-30-script-et-copie-ancienne.md`).
 - Recréer la tâche planifiée avec ce dépôt attaché. Accepté, à faire plus tard : Claude lira d'abord la
   documentation officielle pour donner les étapes exactes.
 
