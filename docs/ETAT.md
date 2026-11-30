@@ -15,7 +15,6 @@ Règles d'entretien : `CLAUDE.md`, partie « Mémoire du projet ».
   plein écran sur téléphone, bouton retour = réduire). Une appli avec `site` en `https://` et
   `ouverture: "fenetre"` s'y ouvre ; Claude / Copilot et la sauvegarde de l'espace viendront ensuite.
 - **Rien n'est encore sur le domaine** : il n'est pas acheté, aucune appli n'y est publiée.
-- **Script de démarrage** (environnement cloud du propriétaire) : version revue le 29/11/2026, sans le réglage Git trop large ; lancée ici sans erreur. Remplacement sur l'autre environnement signalé par la session dédiée, à confirmer par le propriétaire.
 
 ## Décisions en vigueur
 
@@ -71,7 +70,6 @@ Règles d'entretien : `CLAUDE.md`, partie « Mémoire du projet ».
 Dans une nouvelle session (dépôt Atelier seul ; `/model haiku`, `/effort xhigh`, `/advisor sonnet`) :
 créer `.claude/settings.json` et le fusionner dans `main` (accord donné le 26/11/2026), puis le grand
 ménage, puis la 0.5 et la 0.6. Détail : `docs/memoire/sessions/2026-11-26-echelle-et-conseiller.md`.
-Note du 29/11/2026 (script de démarrage, session dédiée) : `docs/memoire/sessions/2026-11-29-script-et-session.md`.
 
 ## Questions ouvertes
 
@@ -89,7 +87,6 @@ Note du 29/11/2026 (script de démarrage, session dédiée) : `docs/memoire/sess
   (signalé le 29/11/2026 ; détail : `docs/memoire/sessions/2026-11-30-script-et-copie-ancienne.md`).
 - Recréer la tâche planifiée avec ce dépôt attaché. Accepté, à faire plus tard : Claude lira d'abord la
   documentation officielle pour donner les étapes exactes.
-- Vérifier que le script de démarrage de l'autre environnement a bien été remplacé (signalé le 29/11/2026).
 
 ## À traiter plus tard
 
@@ -116,4 +113,3 @@ Note du 29/11/2026 (script de démarrage, session dédiée) : `docs/memoire/sess
   au grand ménage suivant.
 - `docs/memoire/test-modeles.md` (temporaire) : test d'un mois de la tâche planifiée, Sonnet contre
   Opus, calendrier et résultats. Mots-clés : test, modèle, Sonnet, Opus, comparaison, tâche planifiée.
-
