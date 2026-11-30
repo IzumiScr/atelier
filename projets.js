@@ -22,6 +22,16 @@ window.ATELIER_PROJETS = [
     note: "Version 0.1 · mise en ligne Cloudflare à faire"
   },
   {
+    id: "lumen-aurora",
+    nom: "Lumen Aurora",
+    icone: "🔭",
+    description: "Moteur de recherche science et religions : la science pour vérifier ce que disent les religions.",
+    site: "",
+    depot: "",
+    etat: "a-venir",
+    note: "Base de données en préparation"
+  },
+  {
     nom: "Site décapage laser",
     description: "Site de l'entreprise de nettoyage et décapage laser (78, Paris, Île-de-France) et demande de devis.",
     site: "",

@@ -1,6 +1,6 @@
 # Atelier
 
-Portail personnel : une page noire où s'ouvriront plusieurs fenêtres (Atlas OSINT, Religions, Voyage Japon, site d'entreprise, appartement, fiche technique 3D, Claude, Copilot…).
+Portail personnel : une page noire où s'ouvriront plusieurs fenêtres (Atlas OSINT, Lumen Aurora, Voyage Japon, site d'entreprise, appartement, fiche technique 3D, Claude, Copilot…).
 
 ## Étape 1 (ce dépôt aujourd'hui)
 - Page noire, pensée d'abord pour smartphone Android.
