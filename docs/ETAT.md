@@ -1,22 +1,35 @@
 # État du projet Atelier
 
-Mis à jour et vérifié le 29/11/2026. Règles d'entretien : `CLAUDE.md`, partie « Mémoire du projet ».
+Mis à jour le 30/11/2026, vérifié en entier le 27/11/2026.
+Règles d'entretien : `CLAUDE.md`, partie « Mémoire du projet ».
 
 ## Où on en est
 
 - **Étape 0 (préparation) en cours** : 0.1 à 0.4 et le système de mémoire réglés. Dépôt privé
   `atelier-prive` créé (vide, privé) le 26/11/2026.
 - **Le portail actuel** (page noire, code d'accès vérifié dans le navigateur, cartes de projets dans
-  `projets.js`) est en ligne sur GitHub Pages, publié depuis `main`.
+  `projets.js`) est en ligne sur GitHub Pages, publié depuis `main`. Il y reste jusqu'à son
+  déménagement chez Cloudflare : préparé et fusionné le 27/11/2026 (voir `docs/memoire/hebergement-cloudflare.md`),
+  pas encore connecté à Cloudflare.
+- **Fenêtres flottantes (27/11/2026, en ligne)** : `fenetres.js` (lanceur « Applications », barre des fenêtres,
+  plein écran sur téléphone, bouton retour = réduire). Une appli avec `site` en `https://` et
+  `ouverture: "fenetre"` s'y ouvre ; Claude / Copilot et la sauvegarde de l'espace viendront ensuite.
 - **Rien n'est encore sur le domaine** : il n'est pas acheté, aucune appli n'y est publiée.
 - **Script de démarrage** (environnement cloud du propriétaire) : version revue le 29/11/2026, sans le réglage Git trop large ; lancée ici sans erreur. Remplacement sur l'autre environnement signalé par la session dédiée, à confirmer par le propriétaire.
 
 ## Décisions en vigueur
 
-- **Sessions** (29/11/2026) : la suite du portail se fait dans une session dédiée au seul dépôt Atelier, pas dans une session qui mêle plusieurs dépôts.
-- **Domaine** : `aportatelier.fr` (un seul P), `aportatelier.com` en secours. Tant qu'il n'est pas
-  acheté : adresse provisoire, modifiable en un seul endroit.
+- **Hébergement (27/11/2026)** : Cloudflare pour le portail et pour toute appli qui a besoin d'un
+  site. Le propriétaire a un compte avec l'offre Workers payante. GitHub Pages n'est plus la cible :
+  le portail déménage (préparé et fusionné le 27/11/2026, reste à connecter) ; le changement des réglages GitHub
+  attend son « validé ».
+- **Domaine** : `aportatelier.fr` (un seul P, confirmé le 27/11/2026), `aportatelier.com` en secours.
+  Cloudflare ne vend pas les `.fr` : acheter le `.fr` ailleurs, puis y pointer les serveurs de noms
+  Cloudflare (ou prendre le `.com` chez Cloudflare). Tant qu'il n'est pas acheté : adresse provisoire.
 - **Adresses** : le portail à la racine, chaque appli sur `<id>.aportatelier.fr`.
+- **Demande de domaine (27/11/2026)** : à toute demande de création, d'achat ou d'adresse de domaine,
+  proposer d'abord `aportatelier.fr` (un seul P ; dictée parfois déformée), `.com` en secours.
+  L'achat attend le « validé » du propriétaire.
 - **Deux listes** : une publique et neutre (GitHub), une privée (Cloudflare) affichée seulement après
   un code vérifié côté serveur. À ce moment-là (étape 2), le code d'accès est changé et l'empreinte
   retirée de `config.js`.
@@ -35,7 +48,8 @@ Mis à jour et vérifié le 29/11/2026. Règles d'entretien : `CLAUDE.md`, parti
 - **Frontière public / privé (0.2)** : règles dans `CLAUDE.md` ; un dépôt privé séparé tient la
   correspondance « appli A = … ».
 - **Mémoire** : fichiers dans le dépôt et outils de Claude Code (règles dans `CLAUDE.md`), avec une
-  recherche hybride et une veille des outils d'Anthropic (voir la carte ci-dessous).
+  recherche hybride et une veille des outils d'Anthropic (voir la carte ci-dessous). Routine de fin de
+  session (mise à jour, note, envoi dans `main`) faite par Claude seul : accord reconfirmé le 30/11/2026.
 - **Entretien automatique** : tâche planifiée « Atelier : entretien de la mémoire » (dimanche 20 h 13,
   heure de Paris, jusqu'au 26/11/2027 : ménage si le dépôt a changé, puis veille rapide ; premier mois en
   test Sonnet contre Opus, voir la carte). **En pause depuis le 26/11/2026** : ses sessions n'ont pas
@@ -48,8 +62,9 @@ Mis à jour et vérifié le 29/11/2026. Règles d'entretien : `CLAUDE.md`, parti
   « Inviter quelqu'un » : adresse + applis choisies, l'e-mail d'invitation part tout seul (le verrou
   Cloudflare Access accepte une adresse mais n'envoie pas d'invitation lui-même).
 - **Agents permanents** : aucun pour l'instant ; ils viendront plus tard, au moment du codage.
-- **Modèles (26/11/2026)** : échelle Haiku → Sonnet → Opus (règle dans `CLAUDE.md`) ; conseiller Sonnet
-  testé, il marche ; fichier de réglages du dépôt à créer (voir « Prochaine action »).
+- **Modèles** : choix automatique du modèle et de l'effort désactivé le 27/11/2026 (règle dans
+  `CLAUDE.md`) ; le propriétaire choisit lui-même. La « Prochaine action » ci-dessous date d'avant :
+  ses réglages de modèle sont à revoir avec lui.
 
 ## Prochaine action
 
@@ -63,10 +78,15 @@ Note du 29/11/2026 (script de démarrage, session dédiée) : `docs/memoire/sess
 - **Recommandations sans réponse** : accepter que l'historique public garde d'anciens noms ;
   procédure « code perdu » ; bulle Claude reportée.
 
+## Propositions refusées
+
+- 27/11/2026 : une liste de 10 idées liées aux projets en cours (il veut des idées nouvelles, sans lien).
+
 ## À faire par le propriétaire
 
-- Créer un compte Cloudflare gratuit (utile pour l'étape 2).
 - Acheter le domaine, le moment venu.
+- Confirmer que le script de démarrage de son autre environnement cloud a bien été remplacé
+  (signalé le 29/11/2026 ; détail : `docs/memoire/sessions/2026-11-30-script-et-copie-ancienne.md`).
 - Recréer la tâche planifiée avec ce dépôt attaché. Accepté, à faire plus tard : Claude lira d'abord la
   documentation officielle pour donner les étapes exactes.
 - Vérifier que le script de démarrage de l'autre environnement a bien été remplacé (signalé le 29/11/2026).
@@ -76,9 +96,13 @@ Note du 29/11/2026 (script de démarrage, session dédiée) : `docs/memoire/sess
 - `projets.js` contient encore des noms et des liens à retirer de la liste publique (étape 1).
 - La bulle Claude prévue dans d'anciens plans n'a pas de dépôt ; deux demandes de fusion ouvertes
   dans d'autres dépôts en dépendent.
+- Appli C (essai, hors portail public, ajout possible plus tard) : estimation coût / temps à
+  l'étape 2. Détail dans `atelier-prive`.
 
 ## Carte des fichiers de sujet (niveau 3)
 
+- `docs/memoire/hebergement-cloudflare.md` : déménagement du portail vers Cloudflare, construction de
+  `public/`, étapes à suivre sur téléphone. Mots-clés : Cloudflare, Workers, hébergement, GitHub Pages.
 - `docs/memoire/recherche.md` : comment retrouver une information dans la mémoire (carte, mots exacts,
   moteur par le sens plus tard) et comparaison des outils de mémoire. Mots-clés : recherche, sens,
   hybride, index, vecteurs, Basic Memory, Vectorize, claude-mem, Mem0, Graphiti.

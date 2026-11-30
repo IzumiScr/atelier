@@ -8,6 +8,13 @@ la mise en place. Issu de la note de session du 26/11/2026, condensée au grand 
 - Il écrit souvent par dictée vocale : les mots peuvent être déformés (nom de domaine, par exemple).
   Confirmer l'orthographe lettre par lettre avant d'agir.
 - Il répond par numéros ou par « oui / non » aux propositions.
+- Il préfère avancer étape par étape, une demande à la fois (27/11/2026) : une longue demande rend les
+  changements difficiles et crée des contradictions.
+- Sept propositions de suite l'ont fatigué (27/11/2026) : en donner 2 au plus, les plus utiles, dans l'ordre.
+- Il veut plus d'autonomie (27/11/2026) : petites choses faites sans demander ; validation seulement pour
+  une grande étape, un paiement, une clé ou un accès, une suppression définitive, un changement de règle.
+  Il a suspendu la ligne « modèle et effort conseillés » et le « résultat en analogie » ; il garde le
+  « résultat vulgarisé » court et long.
 - Quand les validations à chaque modification l'ont fatigué (26/11/2026), il a demandé de n'en garder
   que pour les grandes étapes et les autorisations : règle dans `CLAUDE.md`. Un « oui » par numéro
   autorise exactement ce que la proposition décrit, fusion comprise si elle la nomme.
@@ -25,6 +32,11 @@ la mise en place. Issu de la note de session du 26/11/2026, condensée au grand 
 
 - Après une fusion dans `main`, revenir tout de suite sur la branche de travail, puis vérifier la branche
   active avant chaque commit (sinon un changement de règle peut être commité sur `main` par erreur).
+- Une session ouverte depuis plusieurs jours garde une copie ancienne du dépôt, et `/clear` ne la met pas
+  à jour : avant tout travail, récupérer `main` et relire `CLAUDE.md` et `docs/ETAT.md` depuis `main`.
+  Le 30/11/2026, une session avait 20 changements de retard et suivait d'anciennes consignes.
+- Le modèle réglé et le modèle qui répond peuvent différer : le vérifier dans l'état de la session, pas
+  d'après le réglage seul (30/11/2026).
 
 - Le modèle d'une conversation ne se change que par `/model` et `/effort`, tapés par le propriétaire, une
   commande par message (suivie de texte, elle n'est pas reconnue). Un autre modèle peut aider : un
