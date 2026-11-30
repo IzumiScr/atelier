@@ -32,6 +32,11 @@ la mise en place. Issu de la note de session du 26/11/2026, condensée au grand 
 
 - Après une fusion dans `main`, revenir tout de suite sur la branche de travail, puis vérifier la branche
   active avant chaque commit (sinon un changement de règle peut être commité sur `main` par erreur).
+- Une session ouverte depuis plusieurs jours garde une copie ancienne du dépôt, et `/clear` ne la met pas
+  à jour : avant tout travail, récupérer `main` et relire `CLAUDE.md` et `docs/ETAT.md` depuis `main`.
+  Le 30/11/2026, une session avait 20 changements de retard et suivait d'anciennes consignes.
+- Le modèle réglé et le modèle qui répond peuvent différer : le vérifier dans l'état de la session, pas
+  d'après le réglage seul (30/11/2026).
 
 - Le modèle d'une conversation ne se change que par `/model` et `/effort`, tapés par le propriétaire, une
   commande par message (suivie de texte, elle n'est pas reconnue). Un autre modèle peut aider : un
